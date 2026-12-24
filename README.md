@@ -2,9 +2,7 @@
 
 In August of 2026 I was diagnosed with two rare diseases, which sidelined me from my job as well as rapid onset non-length-dependent immune-mediated neuropathy in my hands and feet. https://www.rarezebra.org/diseases/rippling-muscle-disease-with-myasthenia-gravis/
 
-I'm a developer and digital artist. My background is in Drupal and front-end theming, and these days I mostly build with [Astro](https://astro.build), Tailwind and Claude Code. I like design systems, accessibility, old radios and midcentury modern anything.
-
-
+I'm a software engineer and digital artist. I build with modern JS frameworks such as Astro and React backed by Tailwind, and I orchestrate and collaborate with Claude Code. I like design systems, accessibility, old radios, and midcentury modern anything.
 
 ## Sites
 
