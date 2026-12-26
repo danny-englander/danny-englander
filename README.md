@@ -12,7 +12,11 @@ I'm a software engineer and digital artist. I build with modern JS frameworks su
 
 ## Design kits
 
-**[Agentic Design Kits](https://www.agenticdesignkits.com)** are design kits your AI agent can implement, for Astro and Tailwind v4. There are two so far: [Swiss Minimal](https://www.swissminimal.ch) and [Verdigris](https://www.verdigris.ch). ([Source](https://github.com/danny-englander/agentic-design-kits))
+**[Agentic Design Kits](https://www.agenticdesignkits.com)** are design kits your AI agent can implement for any web stack, with optional extras for Astro and Tailwind v4. There are three so far ([source](https://github.com/danny-englander/agentic-design-kits)):
+
+- **[Swiss Minimal](https://www.swissminimal.ch):** Swiss and Bauhaus inspired, with flat color, thick rules and one typeface.
+- **[Verdigris](https://www.verdigris.ch):** copper green and copper, set in Cormorant, with engraved line work.
+- **[Kernel Mono](https://kernelmono.agenticdesignkits.com):** one monospace typeface in black, white and a single yellow.
 
 ## Tools
 
