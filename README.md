@@ -25,3 +25,5 @@ I'm a software engineer and digital artist. I build with modern JS frameworks su
 - **[embed-image-metadata-llm](https://github.com/danny-englander/embed-image-metadata-llm):** writes alt text, titles and keywords with an LLM and embeds them right in the image files.
 - **[suno-ai-downloader](https://github.com/danny-englander/suno-ai-downloader):** downloads your music from Suno, with organized filenames and prompts.
 
+<img width="600" height="600" alt="images" src="https://github.com/user-attachments/assets/bf9fc34d-6c96-436d-922b-940e96509eb5" />
+
