@@ -1,7 +1,5 @@
 # Hi, I'm Danny
 
-In August of 2026 I was diagnosed with two rare diseases, [rippling muscle disease with myasthenia gravis](https://www.rarezebra.org/diseases/rippling-muscle-disease-with-myasthenia-gravis/), along with a rapid-onset, non-length-dependent, immune-mediated neuropathy in my hands and feet. Together they sidelined me from my job.
-
 I'm a software engineer and digital artist. I build with modern JS frameworks such as Astro and React backed by Tailwind, and I orchestrate and collaborate with Claude Code. I like design systems, accessibility, old radios, and midcentury modern anything.
 
 ## Sites
