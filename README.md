@@ -1,6 +1,10 @@
 # Hi, I'm Danny
 
+<img align="right" width="300" alt="Art Deco radio in copper and dark green, with a sunburst speaker grille, a tuning dial and two smiling robot faces as its knobs" src="https://github.com/user-attachments/assets/bf9fc34d-6c96-436d-922b-940e96509eb5" />
+
 In August of 2026 I was diagnosed with two rare diseases, which sidelined me from my job as well as rapid onset non-length-dependent immune-mediated neuropathy in my hands and feet. https://www.rarezebra.org/diseases/rippling-muscle-disease-with-myasthenia-gravis/ I'm a software engineer and digital artist. I build with modern JS frameworks such as Astro and React backed by Tailwind, and I orchestrate and collaborate with Claude Code. I like design systems, accessibility, old radios, and midcentury modern anything. 
+
+<br clear="both">
 
 ## Sites
 
@@ -24,6 +28,3 @@ In August of 2026 I was diagnosed with two rare diseases, which sidelined me fro
 - **[localhost-dashboard](https://github.com/danny-englander/localhost-dashboard):** a tiny page to start, stop and keep an eye on local dev servers on a Mac.
 - **[embed-image-metadata-llm](https://github.com/danny-englander/embed-image-metadata-llm):** writes alt text, titles and keywords with an LLM and embeds them right in the image files.
 - **[suno-ai-downloader](https://github.com/danny-englander/suno-ai-downloader):** downloads your music from Suno, with organized filenames and prompts.
-
-<img width="600" height="600" alt="images" src="https://github.com/user-attachments/assets/bf9fc34d-6c96-436d-922b-940e96509eb5" />
-
