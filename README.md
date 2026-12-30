@@ -29,4 +29,5 @@ I'm a software engineer and digital artist. I build with modern JS frameworks su
 - **[merge-watch](https://github.com/danny-englander/merge-watch):** a Claude Code mod that notices when a pull request merges, then runs that repo's own post-merge steps.
 - **[localhost-dashboard](https://github.com/danny-englander/localhost-dashboard):** a tiny page to start, stop, and keep an eye on local dev servers on a Mac.
 - **[embed-image-metadata-llm](https://github.com/danny-englander/embed-image-metadata-llm):** writes alt text, titles, and keywords with an LLM and embeds them right in the image files.
+- **[leonardo-ai-image-downloader](https://github.com/danny-englander/leonardo-ai-image-downloader):** downloads your Leonardo.ai images, upscales, and videos by date range, and embeds their prompts and other details in the files.
 - **[suno-ai-downloader](https://github.com/danny-englander/suno-ai-downloader):** downloads your music from Suno, with organized filenames and prompts.
